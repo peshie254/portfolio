@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patience | Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <h2 class="logo">Peshy</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="themeToggle">🌙</button></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Hello, I'm <span>Patience Kharasi</span></h1>
+    <p id="typing"></p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm learning web development and building projects using HTML, CSS, and JavaScript.
+      This portfolio is part of my revision practice.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+      <h3>Project One</h3>
+      <p>Short description of what it does.</p>
+      <a href="#">Live Demo</a>
+      <a href="#">GitHub</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Project Two</h3>
+      <p>Short description of what it does.</p>
+      <a href="#">Live Demo</a>
+      <a href="#">GitHub</a>
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Patience</p>
+  </footer>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
